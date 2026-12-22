@@ -22,11 +22,3 @@ url = "mailto:contact@lemondouble.com"
 
 [social.params]
 icon = "mail"
-
-[[social]]
-identifier = "misskey"
-name = "misskey"
-url = "https://sns.lemondouble.com/@lemondouble"
-
-[social.params]
-icon = "misskey"

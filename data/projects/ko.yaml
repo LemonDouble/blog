@@ -410,11 +410,11 @@ projects:
         private: false
         tagline: "셀프호스팅 마이크로블로깅 플랫폼"
         languages: ["TypeScript"]
-        status: "운영중"
+        status: "archived"
         description: |
-          [sns.lemondouble.com](https://sns.lemondouble.com)에서 약 1년째 운영중인 Misskey 인스턴스입니다.
+          sns.lemondouble.com에서 2026년 12월까지 운영했던 Misskey 인스턴스입니다.
 
-          `lemon` 브랜치에서 아이콘 변경 같은 커스터마이징을 하면서, 업스트림 릴리즈랑 꾸준히 싱크를 맞추고 있습니다.
+          `lemon` 브랜치에서 아이콘 변경 같은 커스터마이징을 하면서, 업스트림 릴리즈랑 꾸준히 싱크를 맞췄습니다.
         url: "https://github.com/LemonDouble/misskey"
         fork_of: "misskey-dev/misskey"
 
@@ -467,13 +467,13 @@ projects:
         private: true
         tagline: "GeekNews → Misskey 자동 포스팅 봇"
         languages: ["TypeScript"]
-        status: "운영중"
+        status: "archived"
         description: |
           GeekNews에서 제공하는 Google Chat 웹훅을 받아서, Misskey 봇 계정으로 자동 포스팅하는 Cloudflare Workers입니다.
 
-          2023년 7월부터 약 3년째 운영중입니다.
+          2023년 7월부터 약 3년간 운영했습니다.
 
-          2개월 전쯤에 GeekNews 측에서 도메인 검사를 추가하면서 연동이 끊겼었는데, 지푸라기라도 붙잡는 심정으로.. GeekNews 측에 문의했더니 정말 감사하게도 예외처리를 해 주셔서, 다시 복구되어서 운영되고 있습니다.
+          2개월 전쯤에 GeekNews 측에서 도메인 검사를 추가하면서 연동이 끊겼었는데, 지푸라기라도 붙잡는 심정으로.. GeekNews 측에 문의했더니 정말 감사하게도 예외처리를 해 주셔서, 다시 복구되어서 운영했습니다.
         url: null
 
       - name: "lemon-k8s-cluster"
@@ -499,7 +499,7 @@ projects:
           - **RustFS**: S3 호환 오브젝트 스토리지
           - **Zot**: OCI 호환 컨테이너 이미지 레지스트리
           - **CloudNative PG**: PostgreSQL 클러스터 (pgvector, S3 백업)
-          - **Argo Workflows**: 크론 워크플로우 (팔로워 체크, Misskey 캐시 정리 등)
+          - **Argo Workflows**: 크론 워크플로우 (팔로워 체크 등)
           - **Longhorn**: 분산 블록 스토리지 (SSD/NVMe/HDD 3계층)
           - 그 외 Traefik, MetalLB, cert-manager, KEDA, Sealed Secrets, Beszel 등 인프라 스택
         url: null

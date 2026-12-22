@@ -16,7 +16,6 @@ avatar = "/img/avatar.png"
 [social]
 github = "https://github.com/LemonDouble"
 email = "contact@lemondouble.com"
-misskey = "https://sns.lemondouble.com/@lemondouble"
 
 [comments]
 enabled = true
