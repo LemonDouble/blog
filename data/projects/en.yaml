@@ -410,11 +410,11 @@ projects:
         private: false
         tagline: "Self-hosted microblogging platform"
         languages: ["TypeScript"]
-        status: "운영중"
+        status: "archived"
         description: |
-          A Misskey instance I've been running for about a year at [sns.lemondouble.com](https://sns.lemondouble.com).
+          A Misskey instance I ran at sns.lemondouble.com until December 2026.
 
-          I do customizations like icon changes on the `lemon` branch, while keeping it in sync with upstream releases.
+          I did customizations like icon changes on the `lemon` branch, while keeping it in sync with upstream releases.
         url: "https://github.com/LemonDouble/misskey"
         fork_of: "misskey-dev/misskey"
 
@@ -467,13 +467,13 @@ projects:
         private: true
         tagline: "GeekNews → Misskey auto-posting bot"
         languages: ["TypeScript"]
-        status: "운영중"
+        status: "archived"
         description: |
           A Cloudflare Workers project that takes the Google Chat webhook from GeekNews and auto-posts to Misskey via a bot account.
 
-          Running for about 3 years since July 2023.
+          Ran for about 3 years from July 2023.
 
-          About 2 months ago, GeekNews added domain checks and the integration broke. Grasping at straws, I reached out to GeekNews, and they very kindly added an exception, so it's running again.
+          About 2 months ago, GeekNews added domain checks and the integration broke. Grasping at straws, I reached out to GeekNews, and they very kindly added an exception, so it was running again.
         url: null
 
       - name: "lemon-k8s-cluster"
@@ -499,7 +499,7 @@ projects:
           - **RustFS**: S3-compatible object storage
           - **Zot**: OCI-compatible container image registry
           - **CloudNative PG**: PostgreSQL cluster (pgvector, S3 backups)
-          - **Argo Workflows**: Cron workflows (follower checks, Misskey cache cleanup, etc.)
+          - **Argo Workflows**: Cron workflows (follower checks, etc.)
           - **Longhorn**: Distributed block storage (3-tier SSD/NVMe/HDD)
           - Plus the rest of the infra stack: Traefik, MetalLB, cert-manager, KEDA, Sealed Secrets, Beszel, etc.
         url: null
